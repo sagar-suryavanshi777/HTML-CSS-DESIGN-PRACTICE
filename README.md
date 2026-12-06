@@ -1,4 +1,4 @@
-# kanye-west INDIAN. — Creative UI Design
+# INDIAN. — Creative UI Design
 
 About the Project
 
