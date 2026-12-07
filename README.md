@@ -1,13 +1,10 @@
-# INDIAN. — Creative UI Design
+# HTML & CSS UI Collection.
 
-About the Project
+Welcome to my UI collection!
 
-Sometimes the best ideas come at unexpected times. This one actually came to me around 2 AM, and I decided to turn that random idea into something real.
+This repository is where I share my frontend experiments, creative ideas, and UI designs built using HTML and CSS.
 
-INDIAN. is a music-inspired hero section UI concept featuring Kanye West. I wanted to keep the design clean, bold, and visually balanced, with a strong red background, minimal navigation, and a central character that grabs attention.
+I'm currently learning frontend development and using these projects to improve my skills, explore different layouts, experiment with CSS, and understand how good user interfaces are built.
 
-I built this project using HTML and CSS, focusing on layout, positioning, typography, spacing, and visual consistency.
-
-A Little Note
-
-This is one of my personal experiments where I took an idea from my mind and tried to turn it into a real interface.
+The goal of this repository is simple: keep building, keep experimenting, learn from mistakes, and get better at frontend development with every project.
+More designs and experiments coming soon! 
