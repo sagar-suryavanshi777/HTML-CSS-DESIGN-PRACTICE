@@ -1,0 +1,508 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    
+}
+main{
+    height: 100%;
+    width: 100%;
+}
+
+nav{
+    padding: 18px 80px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+}
+.navleft{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.micro{
+    margin-right: 20px;
+}
+.navright{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.search{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.cart{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+p{
+    font-size: 13px;
+    font-weight: 100;
+    color: rgb(59, 58, 58);
+    cursor: pointer;
+}
+.navleft p:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 9px;
+}
+.navright p:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 9px;
+}
+.m{
+    height: 40px;
+    width: 40px;
+    background-color: transparent;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(59, 58, 58); ;
+}
+.me{
+    font-weight: 300;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+section{
+    height: 78%;
+    width: 100%;
+    background-image: url("https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Featured-Surface-Laptop-13-2Ed-Pro-12-2Ed-SnapdragonX2-Platinum-Attract?&resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2160&hei=1215&qlt=90&fit=constrain&dpr=on,2");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+
+.box{
+    margin-left: 80px; 
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+section button{
+    width: 120px;
+    height: 45px;
+    color: white;
+    background-color: #0078D4;
+    border: none;
+    border-radius: 13px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 540;
+
+}
+
+button:hover{
+    background-color: #006DC1;
+}
+
+.coming{
+    background-color: #882A8B;
+    width: 129px;
+    height: 32px;
+    padding:8px 20px;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+
+}
+h1{
+    font-size: 3vmax;
+    font-weight: 549;
+    cursor: pointer;
+}
+.para{
+    font-size: 1.2vmax;
+    line-height: 26px;
+}
+
+.catogroy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+    gap: 40px;
+
+}
+
+.catbox{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 2px;
+    color: #004275;
+
+
+}
+
+.paraaa{
+    font-size: 16px;
+    font-weight: 549;
+    color: #004275;
+}
+
+.cardboxx{
+    height: 60%;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center ;
+    gap: 10px;
+    padding: 10px 80px;
+
+}
+
+.box1{
+    height: 95%;
+    width: 20%;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2) ;
+}
+.cardboxx .box1:hover{
+
+     box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.4) ;
+    
+}
+
+
+
+.imagee{
+
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+    background-color: green;
+    border-radius: 15px;
+    width:95%;
+    flex-shrink: 1;
+    overflow: hidden;  
+}
+
+.msimg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.detail{
+    margin-left: 20px;
+}
+#save{
+    font-size: 15px;
+    line-height: 19px;
+    margin-top: 20px;
+    font-weight: 540;
+}
+
+#more{
+    margin-top: 30px;
+    padding: 10px 20px;
+    font-size: 13px;
+    background-color: #0078D4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor:pointer;
+}
+
+.onedrive{
+    font-weight: 500;
+}
+
+.bigcard{
+    /* background-color: red; */
+    height: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+}
+
+.onecard{
+    height: 90%;
+    width: 92%;
+    /* background-color: #006DC1; */
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 15px;
+     box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2) ;
+}
+.somedetails{
+    height: 95%;
+    width: 55%;
+    /* background-color: aqua; */
+}
+
+.bigimage{
+    height: 95%;
+    width: 50%;
+    border-radius: 16px;
+    /* background-color: green; */
+}
+
+.bigg{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+}
+.somedetails .design{
+    margin-top: 170px;
+    margin-left: 15px;
+    font-size: 32px;
+    font-weight: 200;
+}
+
+.somedetails .details{
+    margin-left: 15px;
+    margin-top: 16px;
+    line-height: 25px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.somedetails .bigbtn{
+    margin-left: 15px;
+    margin-top: 200px;   
+    padding: 12px 14px;
+    color: white;
+    background-color: #0078D4;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.cardboxx2{
+
+    margin-top: 10px;
+    height: 90%;
+    width: 100%;
+    background-color: #DCEEF8;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center ;
+    padding: 70px 30px;
+    position: relative;
+
+}
+
+.box12{
+    background-color: white;
+    margin-top: 120px;
+    height: 95%;
+    width: 21%;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2) ;
+}
+.cardboxx2 .box12:hover{
+
+     box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.4) ;
+    
+}
+.business{
+
+    position: absolute;
+    left: 80px;
+    top: 95px;
+    font-size: 30px;
+    font-weight: 545;
+
+}
+
+
+#save1{
+    font-size: 15px;
+    line-height: 23px;
+    margin-top: 20px;
+    font-weight: 540;
+}
+
+#more1{
+    margin-top: 50px;
+    padding: 10px 20px;
+    font-size: 15px;
+    background-color: #0078D4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor:pointer;
+}
+
+.onedrive1{
+    font-weight: 200;
+    font-size: 19px;
+    
+}
+
+
+footer{
+    height: 55%;
+    width: 100%;
+    background-color:#F2F2F2;
+    margin-top: 60px;
+    padding: 80px 80px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+}
+
+.footerbox{
+    height: 50%;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footerbox h4{
+    font-weight: 500;
+    color: rgb(82, 82, 82);
+}
+.footerbox p{
+    font-size: 10px;
+    font-weight: 300;
+}
+.footerbox p:hover{
+    text-decoration-line: underline;
+}
+
+/* Responsive */
+
+.res-btn{
+    display: none ;
+}
+ .navv{
+    display: none;
+ }
+
+ .res-box{
+    height: 40%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #E7E2F6;
+    display: none;
+ }
+
+ .res-box button{
+    width: 120px;
+    height: 45px;
+    color: white;
+    background-color: #0078D4;
+    border: none;
+    border-radius: 13px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 540;
+ }
+@media(max-width:1245px){
+    .res-1245{
+        display: none;
+    }
+}
+
+@media(max-width : 1101px){
+
+    .res-support{
+        display: none;
+    }
+    .res-btn{
+        display: flex;
+    }
+    .cardboxx{
+        padding: 0px 200px;
+
+    }
+
+}
+
+@media(max-width : 975px){
+    .res-975{
+        display: none;
+    }
+}
+@media(max-width : 927px){
+    .res-927{
+        display: none;
+    }
+}
+
+@media(max-width : 875px){
+    .res-875{
+        display: none;
+    }
+}
+
+@media(max-width : 859px){
+    nav{
+        display: none;
+    }
+
+    .navv{
+        display: flex;
+        padding: 18px 30px;
+        align-items: center;
+    }
+}
+
+/* section */
+
+@media(max-width : 859px){
+    .res-box{
+        display: flex;
+        padding: 200px 0px;
+    }
+    .res-859{
+        display: none;
+    }
+
+    section{
+        height: 45%;
+        background-size: cover;
+    }
+
+    .catogroy{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-top: 40px;
+    }
+    .cardboxx{
+        flex-direction: column;
+        
+    }
+}
